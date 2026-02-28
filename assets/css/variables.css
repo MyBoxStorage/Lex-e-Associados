@@ -1,0 +1,165 @@
+/* ============================================
+   LEX & ASSOCIADOS - CSS CUSTOM PROPERTIES
+   Design Tokens for the entire website
+   ============================================ */
+
+:root {
+  /* ============================================
+     PRIMARY COLORS - Navy Blue Palette
+     ============================================ */
+  --color-navy:        #0D1B2A;   /* Deep navy blue - primary background */
+  --color-navy-mid:    #1B2E45;   /* Mid navy - card backgrounds */
+  --color-navy-light:  #243A55;   /* Light navy - hover states */
+  --color-navy-dark:   #0A1628;   /* Darker navy for gradients */
+
+  /* ============================================
+     GOLD ACCENT COLORS
+     ============================================ */
+  --color-gold:        #C9A84C;   /* Primary gold */
+  --color-gold-light:  #E8C97A;   /* Light gold - hover states */
+  --color-gold-dark:   #A8892A;   /* Dark gold - pressed/active */
+  --color-gold-muted:  rgba(201, 168, 76, 0.25); /* Muted gold for borders */
+
+  /* ============================================
+     NEUTRAL COLORS
+     ============================================ */
+  --color-white:       #F8F6F0;   /* Ice white - primary text */
+  --color-gray-100:    #EBEBEB;   /* Light gray */
+  --color-gray-300:    #BBBBBB;   /* Medium gray - muted text */
+  --color-gray-500:    #888888;   /* Gray */
+  --color-gray-700:    #444444;   /* Dark gray */
+
+  /* ============================================
+     SEMANTIC COLORS
+     ============================================ */
+  --color-bg:          var(--color-navy);
+  --color-surface:     var(--color-navy-mid);
+  --color-surface-hover: var(--color-navy-light);
+  --color-border:      rgba(201, 168, 76, 0.25);
+  --color-border-solid: #C9A84C;
+  --color-text:        var(--color-white);
+  --color-text-muted:  var(--color-gray-300);
+  --color-accent:      var(--color-gold);
+
+  /* Semantic / composite tokens */
+  --color-error:       #e74c3c;
+  --color-navy-95:     rgba(13, 27, 42, 0.95);
+  --color-gold-30:     rgba(201, 168, 76, 0.3);
+
+  /* ============================================
+     TYPOGRAPHY
+     ============================================ */
+  --font-heading:      'EB Garamond', Georgia, serif;
+  --font-body:         'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+  
+  --font-size-xs:      0.75rem;    /* 12px */
+  --font-size-sm:      0.875rem;   /* 14px */
+  --font-size-base:    1rem;       /* 16px */
+  --font-size-md:      1.125rem;   /* 18px */
+  --font-size-lg:      1.25rem;    /* 20px */
+  --font-size-xl:      1.5rem;     /* 24px */
+  --font-size-2xl:     2rem;       /* 32px */
+  --font-size-3xl:     2.5rem;     /* 40px */
+  --font-size-4xl:     3.5rem;     /* 56px */
+  --font-size-5xl:     5rem;       /* 80px */
+
+  --font-weight-light:   300;
+  --font-weight-regular: 400;
+  --font-weight-medium:  500;
+  --font-weight-semibold: 600;
+  --font-weight-bold:    700;
+
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.7;
+  --line-height-loose: 2;
+
+  --letter-spacing-tight: -0.02em;
+  --letter-spacing-normal: 0;
+  --letter-spacing-wide: 0.05em;
+  --letter-spacing-wider: 0.1em;
+  --letter-spacing-widest: 0.15em;
+
+  /* ============================================
+     SPACING SCALE
+     ============================================ */
+  --space-xs:  0.5rem;   /* 8px */
+  --space-sm:  1rem;     /* 16px */
+  --space-md:  2rem;     /* 32px */
+  --space-lg:  4rem;     /* 64px */
+  --space-xl:  6rem;     /* 96px */
+  --space-2xl: 8rem;     /* 128px */
+
+  /* ============================================
+     BORDER RADIUS
+     ============================================ */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* ============================================
+     SHADOWS
+     ============================================ */
+  --shadow-card:    0 4px 24px rgba(0, 0, 0, 0.3);
+  --shadow-gold:    0 0 20px rgba(201, 168, 76, 0.2);
+  --shadow-hover:   0 8px 40px rgba(0, 0, 0, 0.5);
+  --shadow-lg:      0 16px 48px rgba(0, 0, 0, 0.4);
+
+  /* ============================================
+     TRANSITIONS
+     ============================================ */
+  --transition-fast:   0.15s ease;
+  --transition-base:   0.3s ease;
+  --transition-slow:   0.5s ease;
+  --transition-slower: 0.8s ease;
+
+  /* ============================================
+     Z-INDEX SCALE
+     ============================================ */
+  --z-base:     1;
+  --z-dropdown: 100;
+  --z-sticky:   500;
+  --z-navbar:   1000;
+  --z-modal:    2000;
+  --z-loader:   3000;
+  --z-toast:    4000;
+
+  /* ============================================
+     CONTAINER WIDTHS
+     ============================================ */
+  --container-sm:  640px;
+  --container-md:  768px;
+  --container-lg:  1024px;
+  --container-xl:  1200px;
+  --container-2xl: 1400px;
+
+  /* ============================================
+     NAVBAR DIMENSIONS
+     ============================================ */
+  --navbar-height: 80px;
+  --navbar-height-mobile: 64px;
+}
+
+/* ============================================
+   HIGH CONTRAST MODE SUPPORT
+   ============================================ */
+@media (prefers-contrast: high) {
+  :root {
+    --color-border: rgba(201, 168, 76, 0.5);
+    --color-text-muted: #DDDDDD;
+  }
+}
+
+/* ============================================
+   REDUCED MOTION SUPPORT
+   ============================================ */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --transition-fast: 0.01s;
+    --transition-base: 0.01s;
+    --transition-slow: 0.01s;
+    --transition-slower: 0.01s;
+  }
+}

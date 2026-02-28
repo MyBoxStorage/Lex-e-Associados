@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lex & Associados - Advocacia de excelência no Rio Grande do Sul. Há mais de 15 anos protegendo direitos e construindo soluções jurídicas precisas em Direito Civil, Trabalhista, Empresarial e Digital.">
+  <meta name="keywords" content="advocacia, advogados, direito, Rio Grande do Sul, Porto Alegre, direito civil, direito trabalhista, direito empresarial, LGPD, consultoria jurídica">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="Lex & Associados">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Lex & Associados - Advocacia e Assessoria Jurídica">
+  <meta property="og:description" content="Direito com clareza. Resultados com confiança. Há mais de 15 anos protegendo direitos no Rio Grande do Sul.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lexassociados.com.br/">
+  <meta property="og:image" content="https://lexassociados.com.br/assets/img/og-image.svg">
+  
+  <!-- Canonical -->
+  <link rel="canonical" href="https://lexassociados.com.br/">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚖️</text></svg>">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/reset.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+  <link rel="stylesheet" href="assets/css/navbar.css">
+  <link rel="stylesheet" href="assets/css/footer.css">
+  <link rel="stylesheet" href="assets/css/animations.css">
+  <link rel="stylesheet" href="assets/css/loader.css">
+  <link rel="stylesheet" href="assets/css/accessibility.css">
+  <link rel="stylesheet" href="assets/css/pages/home.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+  
+  <title>Lex & Associados - Advocacia e Assessoria Jurídica | RS</title>
+  
+  <style>
+    /* Scroll to top button */
+    .scroll-to-top {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      width: 50px;
+      height: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-color: var(--color-gold);
+      border-radius: var(--radius-full);
+      color: var(--color-navy);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(20px);
+      transition: all var(--transition-base);
+      z-index: var(--z-sticky);
+      cursor: pointer;
+      border: none;
+    }
+    
+    .scroll-to-top--visible {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+    
+    .scroll-to-top:hover {
+      background-color: var(--color-gold-light);
+      transform: translateY(-2px);
+    }
+    
+    .scroll-to-top svg {
+      width: 24px;
+      height: 24px;
+    }
+    
+    @media (max-width: 640px) {
+      .scroll-to-top {
+        width: 44px;
+        height: 44px;
+        bottom: 1rem;
+        right: 1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Skip to main content -->
+  <a href="#main-content" class="skip-link">Pular para conteúdo principal</a>
+  
+  <!-- Loader -->
+  <div id="loader" class="loader">
+    <div class="loader__logo">
+      <svg class="loader__logo-icon animate-pulse" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M32 4L4 20H60L32 4Z" stroke="currentColor" stroke-width="2" fill="none"/>
+        <line x1="32" y1="20" x2="32" y2="48" stroke="currentColor" stroke-width="2"/>
+        <circle cx="32" cy="52" r="6" stroke="currentColor" stroke-width="2" fill="none"/>
+        <line x1="12" y1="28" x2="24" y2="28" stroke="currentColor" stroke-width="2"/>
+        <ellipse cx="18" cy="36" rx="10" ry="4" stroke="currentColor" stroke-width="2" fill="none"/>
+        <line x1="40" y1="28" x2="52" y2="28" stroke="currentColor" stroke-width="2"/>
+        <ellipse cx="46" cy="36" rx="10" ry="4" stroke="currentColor" stroke-width="2" fill="none"/>
+      </svg>
+      <span class="loader__logo-text">LEX & ASSOCIADOS</span>
+    </div>
+    <span class="loader__text">Carregando...</span>
+    <div class="loader__progress">
+      <div class="loader__progress-bar"></div>
+    </div>
+  </div>
+  
+  <!-- Navigation -->
+  <header class="navbar" role="banner" aria-label="Navegação principal">
+    <div class="navbar__container">
+      <!-- Mobile toggle -->
+      <button class="navbar__toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="navbar-menu">
+        <span class="navbar__toggle-line"></span>
+        <span class="navbar__toggle-line"></span>
+        <span class="navbar__toggle-line"></span>
+      </button>
+      
+      <!-- Logo -->
+      <a href="index.html" class="navbar__logo" aria-label="Lex & Associados — página inicial">
+        <svg class="navbar__logo-symbol" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M32 4L4 20H60L32 4Z" stroke="currentColor" stroke-width="2" fill="none"/>
+          <line x1="32" y1="20" x2="32" y2="48" stroke="currentColor" stroke-width="2"/>
+          <circle cx="32" cy="52" r="6" stroke="currentColor" stroke-width="2" fill="none"/>
+          <line x1="12" y1="28" x2="24" y2="28" stroke="currentColor" stroke-width="2"/>
+          <ellipse cx="18" cy="36" rx="10" ry="4" stroke="currentColor" stroke-width="2" fill="none"/>
+          <line x1="40" y1="28" x2="52" y2="28" stroke="currentColor" stroke-width="2"/>
+          <ellipse cx="46" cy="36" rx="10" ry="4" stroke="currentColor" stroke-width="2" fill="none"/>
+        </svg>
+        <span class="navbar__logo-text">LEX & ASSOCIADOS</span>
+        <span class="navbar__logo-subtitle">ADVOCACIA E ASSESSORIA JURÍDICA</span>
+      </a>
+      
+      <!-- Desktop Navigation -->
+      <nav class="navbar__nav" role="navigation" aria-label="Navegação principal">
+        <div class="navbar__nav-left">
+          <a href="index.html" class="navbar__link navbar__link--active">Início</a>
+          <a href="sobre.html" class="navbar__link">Sobre</a>
+          <a href="servicos.html" class="navbar__link">Serviços</a>
+        </div>
+        <div class="navbar__nav-right">
+          <a href="equipe.html" class="navbar__link">Equipe</a>
+          <a href="casos.html" class="navbar__link">Casos</a>
+          <a href="blog.html" class="navbar__link">Blog</a>
+          <a href="contato.html" class="navbar__link">Contato</a>
+        </div>
+      </nav>
+    </div>
+    
+    <!-- Mobile Menu -->
+    <div class="navbar__mobile-menu" role="navigation" aria-label="Navegação mobile" id="navbar-menu">
+      <a href="index.html" class="navbar__mobile-link navbar__mobile-link--active">Início</a>
+      <a href="sobre.html" class="navbar__mobile-link">Sobre</a>
+      <a href="servicos.html" class="navbar__mobile-link">Serviços</a>
+      <a href="equipe.html" class="navbar__mobile-link">Equipe</a>
+      <a href="casos.html" class="navbar__mobile-link">Casos</a>
+      <a href="blog.html" class="navbar__mobile-link">Blog</a>
+      <a href="contato.html" class="navbar__mobile-link">Contato</a>
+    </div>
+  </header>
+  
+  <!-- Main Content -->
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero hero-gradient">
+      <div class="hero__content">
+        <span class="hero__badge" data-reveal="fade-up">Advocacia de Excelência</span>
+        <h1 class="hero__title" data-reveal="fade-up" data-reveal-delay="100">Lex & Associados</h1>
+        <p class="hero__subtitle" data-reveal="fade-up" data-reveal-delay="200">Direito com clareza. Resultados com confiança.</p>
+        <p class="hero__description" data-reveal="fade-up" data-reveal-delay="300">Há mais de 15 anos protegendo direitos e construindo soluções jurídicas precisas no Rio Grande do Sul.</p>
+        <div class="hero__buttons" data-reveal="fade-up" data-reveal-delay="400">
+          <a href="contato.html" class="btn btn--primary">Agendar Consulta</a>
+          <a href="https://wa.me/5551990000000" class="btn btn--secondary" target="_blank" rel="noopener noreferrer">
+            <svg class="btn__icon" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            Falar com Advogado
+          </a>
+        </div>
+      </div>
+      <div class="hero__scroll-indicator">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M7 13l5 5 5-5M7 6l5 5 5-5"/>
+        </svg>
+      </div>
+    </section>
+    
+    <!-- Stats Section -->
+    <section class="stats">
+      <div class="container">
+        <div class="stats__grid">
+          <div class="stats__item" data-reveal="fade-up">
+            <div class="stats__number counter__number">+500</div>
+            <div class="stats__label">Casos Concluídos</div>
+          </div>
+          <div class="stats__item" data-reveal="fade-up" data-reveal-delay="100">
+            <div class="stats__number counter__number">+300</div>
+            <div class="stats__label">Clientes Atendidos</div>
+          </div>
+          <div class="stats__item" data-reveal="fade-up" data-reveal-delay="200">
+            <div class="stats__number counter__number">15</div>
+            <div class="stats__label">Anos de Experiência</div>
+          </div>
+          <div class="stats__item" data-reveal="fade-up" data-reveal-delay="300">
+            <div class="stats__number">24h</div>
+            <div class="stats__label">Tempo de Resposta</div>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- About Preview Section -->
+    <section class="about-preview">
+      <div class="container">
+        <div class="about-preview__grid">
+          <div class="about-preview__content" data-reveal="fade-right">
+            <span class="about-preview__badge">Sobre Nós</span>
+            <h2 class="about-preview__title">Excelência Jurídica com Compromisso e Ética</h2>
+            <p class="about-preview__text">A Lex & Associados é um escritório de advocacia comprometido em oferecer soluções jurídicas personalizadas e eficientes. Nossa equipe de advogados altamente qualificados trabalha incansavelmente para proteger os interesses de nossos clientes.</p>
+            <ul class="about-preview__list">
+              <li class="about-preview__item">
+                <svg class="about-preview__item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Atendimento personalizado e humanizado
+              </li>
+              <li class="about-preview__item">
+                <svg class="about-preview__item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Equipe especializada em diversas áreas do direito
+              </li>
+              <li class="about-preview__item">
+                <svg class="about-preview__item-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="20 6 9 17 4 12"></polyline>
+                </svg>
+                Resultados comprovados ao longo de 15 anos
+              </li>
+            </ul>
+            <a href="sobre.html" class="about-preview__link">
+              Conheça nossa história
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+          <div class="about-preview__visual" data-reveal="fade-left">
+            <svg class="about-preview__svg" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="100" cy="100" r="80" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+              <circle cx="100" cy="100" r="60" stroke="currentColor" stroke-width="1" opacity="0.5"/>
+              <circle cx="100" cy="100" r="40" stroke="currentColor" stroke-width="2"/>
+              <path d="M100 20L100 180" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+              <path d="M20 100L180 100" stroke="currentColor" stroke-width="1" opacity="0.3"/>
+              <rect x="85" y="85" width="30" height="30" stroke="currentColor" stroke-width="2" fill="none" transform="rotate(45 100 100)"/>
+              <circle cx="100" cy="100" r="8" fill="currentColor"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Services Preview Section -->
+    <section class="services-preview">
+      <div class="container">
+        <div class="services-preview__header" data-reveal="fade-up">
+          <h2 class="services-preview__title">Áreas de Atuação</h2>
+          <div class="services-preview__line"></div>
+        </div>
+        <div class="services-preview__grid">
+          <!-- Civil Law -->
+          <article class="card card--service" data-reveal="fade-up">
+            <svg class="card--service__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2z"/>
+              <polyline points="14 2 14 10 20 10"/>
+              <path d="M4 30h18"/>
+              <path d="M4 36h18"/>
+              <path d="M4 42h12"/>
+            </svg>
+            <h3 class="card--service__title">Direito Civil</h3>
+            <p class="card--service__description">Contratos, responsabilidade civil, indenizações, direito de família e sucessões. Protegemos seus direitos em todas as esferas da vida civil.</p>
+            <a href="servicos.html" class="card--service__link">
+              Ver mais
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </article>
+          
+          <!-- Labor Law -->
+          <article class="card card--service" data-reveal="fade-up" data-reveal-delay="100">
+            <svg class="card--service__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+              <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+              <circle cx="12" cy="33" r="8"/>
+              <path d="M32 33h10"/>
+              <path d="M37 28v10"/>
+            </svg>
+            <h3 class="card--service__title">Direito Trabalhista</h3>
+            <p class="card--service__description">Consultoria empresarial, defesa de empregados, rescisões, assédio e discriminação. Garantimos justiça nas relações de trabalho.</p>
+            <a href="servicos.html" class="card--service__link">
+              Ver mais
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </article>
+          
+          <!-- Corporate Law -->
+          <article class="card card--service" data-reveal="fade-up" data-reveal-delay="200">
+            <svg class="card--service__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+              <polyline points="9 22 9 12 15 12 15 22"/>
+              <rect x="24" y="12" width="20" height="28" rx="2"/>
+              <line x1="28" y1="20" x2="40" y2="20"/>
+              <line x1="28" y1="28" x2="40" y2="28"/>
+              <line x1="28" y1="36" x2="36" y2="36"/>
+            </svg>
+            <h3 class="card--service__title">Direito Empresarial</h3>
+            <p class="card--service__description">Constituição de empresas, contratos comerciais, fusões e aquisições, compliance. Apoiamos seu negócio em todas as etapas.</p>
+            <a href="servicos.html" class="card--service__link">
+              Ver mais
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </article>
+          
+          <!-- Digital Law & LGPD -->
+          <article class="card card--service" data-reveal="fade-up" data-reveal-delay="300">
+            <svg class="card--service__icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <rect x="26" y="12" width="18" height="24" rx="2"/>
+              <path d="M32 20h6"/>
+              <path d="M32 28h6"/>
+              <circle cx="35" cy="36" r="2"/>
+            </svg>
+            <h3 class="card--service__title">Direito Digital & LGPD</h3>
+            <p class="card--service__description">Adequação à LGPD, contratos digitais, crimes cibernéticos, proteção de dados. Segurança jurídica na era digital.</p>
+            <a href="servicos.html" class="card--service__link">
+              Ver mais
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </article>
+        </div>
+        <div class="services-preview__cta" data-reveal="fade-up">
+          <a href="servicos.html" class="btn btn--secondary">Ver todos os serviços</a>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+      <div class="container">
+        <div class="testimonials__header" data-reveal="fade-up">
+          <h2 class="testimonials__title">O que nossos clientes dizem</h2>
+          <div class="testimonials__line"></div>
+        </div>
+        <div class="testimonials__grid">
+          <!-- Testimonial 1 -->
+          <article class="card card--testimonial" data-reveal="fade-up">
+            <div class="card--testimonial__quote">"</div>
+            <p class="card--testimonial__text">A Lex & Associados foi fundamental na resolução do meu caso civil. Profissionalismo, dedicação e resultados excepcionais. Recomendo sem hesitar.</p>
+            <div class="card--testimonial__author">Carlos Mendonça</div>
+            <div class="card--testimonial__role">Empresário, Porto Alegre</div>
+            <div class="card--testimonial__stars">★★★★★</div>
+          </article>
+          
+          <!-- Testimonial 2 -->
+          <article class="card card--testimonial" data-reveal="fade-up" data-reveal-delay="100">
+            <div class="card--testimonial__quote">"</div>
+            <p class="card--testimonial__text">Excelente assessoria trabalhista. A Dra. Beatriz e sua equipe foram incansáveis na defesa dos direitos dos nossos colaboradores.</p>
+            <div class="card--testimonial__author">Fernanda Lopes</div>
+            <div class="card--testimonial__role">Diretora de RH, Caxias do Sul</div>
+            <div class="card--testimonial__stars">★★★★★</div>
+          </article>
+          
+          <!-- Testimonial 3 -->
+          <article class="card card--testimonial" data-reveal="fade-up">
+            <div class="card--testimonial__quote">"</div>
+            <p class="card--testimonial__text">A consultoria empresarial da Lex foi decisiva para a estruturação jurídica da nossa fusão. Parceiros de confiança para o crescimento.</p>
+            <div class="card--testimonial__author">Roberto Alves</div>
+            <div class="card--testimonial__role">CEO, Gramado</div>
+            <div class="card--testimonial__stars">★★★★★</div>
+          </article>
+        </div>
+      </div>
+    </section>
+    
+    <!-- Blog Preview Section -->
+    <section class="blog-preview">
+      <div class="container">
+        <div class="blog-preview__header" data-reveal="fade-up">
+          <h2 class="blog-preview__title">Artigos Jurídicos</h2>
+          <p class="blog-preview__subtitle">Conhecimento jurídico acessível para você</p>
+          <div class="blog-preview__line"></div>
+        </div>
+        <div class="blog-preview__grid">
+          <!-- Blog Card 1 -->
+          <article class="card--blog" data-reveal="fade-up">
+            <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&h=800&fit=crop" alt="Contratos" class="card--blog__image">
+            <div class="card--blog__overlay"></div>
+            <div class="card--blog__content">
+              <span class="card--blog__category">Direito Civil</span>
+              <h3 class="card--blog__title">O que fazer quando seu contrato é descumprido?</h3>
+              <p class="card--blog__excerpt">Entenda seus direitos e as medidas legais disponíveis quando há descumprimento contratual.</p>
+              <div class="card--blog__meta">
+                <span>Dr. Ricardo Lex Monteiro</span>
+                <span>Março 2024</span>
+              </div>
+              <a href="blog-post-1.html" class="card--blog__link">
+                Ler artigo
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+          
+          <!-- Blog Card 2 -->
+          <article class="card--blog" data-reveal="fade-up" data-reveal-delay="100">
+            <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?w=600&h=800&fit=crop" alt="Direitos do trabalhador" class="card--blog__image">
+            <div class="card--blog__overlay"></div>
+            <div class="card--blog__content">
+              <span class="card--blog__category">Direito Trabalhista</span>
+              <h3 class="card--blog__title">Direitos do trabalhador na rescisão sem justa causa</h3>
+              <p class="card--blog__excerpt">Saiba quais são seus direitos e as verbas rescisórias em caso de demissão sem justa causa.</p>
+              <div class="card--blog__meta">
+                <span>Dra. Beatriz Carvalho Novaes</span>
+                <span>Fevereiro 2024</span>
+              </div>
+              <a href="blog-post-2.html" class="card--blog__link">
+                Ler artigo
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+          
+          <!-- Blog Card 3 -->
+          <article class="card--blog" data-reveal="fade-up">
+            <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=600&h=800&fit=crop" alt="LGPD" class="card--blog__image">
+            <div class="card--blog__overlay"></div>
+            <div class="card--blog__content">
+              <span class="card--blog__category">LGPD</span>
+              <h3 class="card--blog__title">LGPD na prática: o que sua empresa precisa saber</h3>
+              <p class="card--blog__excerpt">Guia prático de adequação à Lei Geral de Proteção de Dados para empresas.</p>
+              <div class="card--blog__meta">
+                <span>Dr. Thiago Andrade Silveira</span>
+                <span>Janeiro 2024</span>
+              </div>
+              <a href="blog-post-3.html" class="card--blog__link">
+                Ler artigo
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+        </div>
+        <div class="blog-preview__cta" data-reveal="fade-up">
+          <a href="blog.html" class="blog-preview__link">
+            Ver todos os artigos
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+    
+    <!-- CTA Banner Section -->
+    <section class="cta-banner">
+      <div class="container">
+        <h2 class="cta-banner__title" data-reveal="fade-up">Precisa de assessoria jurídica?</h2>
+        <p class="cta-banner__subtitle" data-reveal="fade-up" data-reveal-delay="100">Agende uma consulta gratuita e descubra como podemos ajudá-lo.</p>
+        <div class="cta-banner__buttons" data-reveal="fade-up">
+          <a href="contato.html" class="btn btn--navy">Agendar Consulta</a>
+          <a href="https://wa.me/5551990000000" class="btn btn--outline-navy" target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__main">
+        <div class="footer__grid">
+          <!-- Logo & About -->
+          <div class="footer__brand">
+            <a href="index.html" class="footer__logo" aria-label="Lex & Associados">
+              <svg class="footer__logo-symbol" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M32 4L4 20H60L32 4Z" stroke="currentColor" stroke-width="2" fill="none"/>
+                <line x1="32" y1="20" x2="32" y2="48" stroke="currentColor" stroke-width="2"/>
+                <circle cx="32" cy="52" r="6" stroke="currentColor" stroke-width="2" fill="none"/>
+                <line x1="12" y1="28" x2="24" y2="28" stroke="currentColor" stroke-width="2"/>
+                <ellipse cx="18" cy="36" rx="10" ry="4" stroke="currentColor" stroke-width="2" fill="none"/>
+                <line x1="40" y1="28" x2="52" y2="28" stroke="currentColor" stroke-width="2"/>
+                <ellipse cx="46" cy="36" rx="10" ry="4" stroke="currentColor" stroke-width="2" fill="none"/>
+              </svg>
+              <span class="footer__logo-text">LEX & ASSOCIADOS</span>
+              <span class="footer__logo-subtitle">ADVOCACIA E ASSESSORIA JURÍDICA</span>
+            </a>
+            <p class="footer__description">Há mais de 15 anos oferecendo excelência em serviços jurídicos no Rio Grande do Sul. Sua confiança, nosso compromisso.</p>
+            <div class="footer__social">
+              <a href="javascript:void(0)" class="footer__social-link footer__social-link--placeholder" aria-label="LinkedIn — em breve" role="button" title="Em breve">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                  <rect x="2" y="9" width="4" height="12"/>
+                  <circle cx="4" cy="4" r="2"/>
+                </svg>
+              </a>
+              <a href="javascript:void(0)" class="footer__social-link footer__social-link--placeholder" aria-label="Instagram — em breve" role="button" title="Em breve">
+                <svg viewBox="0 0 24 24" fill="currentColor">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5" fill="none" stroke="currentColor" stroke-width="2"/>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" fill="none" stroke="currentColor" stroke-width="2"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" stroke="currentColor" stroke-width="2"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+          
+          <!-- Quick Links -->
+          <div class="footer__column">
+            <h3 class="footer__title">Links Rápidos</h3>
+            <nav class="footer__links" aria-label="Links rápidos">
+              <a href="index.html" class="footer__link">Início</a>
+              <a href="sobre.html" class="footer__link">Sobre</a>
+              <a href="servicos.html" class="footer__link">Serviços</a>
+              <a href="equipe.html" class="footer__link">Equipe</a>
+              <a href="casos.html" class="footer__link">Casos</a>
+              <a href="blog.html" class="footer__link">Blog</a>
+              <a href="contato.html" class="footer__link">Contato</a>
+            </nav>
+          </div>
+          
+          <!-- Practice Areas -->
+          <div class="footer__column">
+            <h3 class="footer__title">Áreas de Atuação</h3>
+            <nav class="footer__links" aria-label="Áreas de atuação">
+              <a href="servicos.html" class="footer__link">Direito Civil</a>
+              <a href="servicos.html" class="footer__link">Direito Trabalhista</a>
+              <a href="servicos.html" class="footer__link">Direito Empresarial</a>
+              <a href="servicos.html" class="footer__link">Direito Digital & LGPD</a>
+              <a href="servicos.html" class="footer__link">Consultoria Preventiva</a>
+            </nav>
+          </div>
+          
+          <!-- Contact -->
+          <div class="footer__column">
+            <h3 class="footer__title">Contato</h3>
+            <div class="footer__contact">
+              <div class="footer__contact-item">
+                <svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+                <div class="footer__contact-text">
+                  <strong>Endereço</strong>
+                  Av. Borges de Medeiros, 1501, Sala 804<br>Porto Alegre, RS
+                </div>
+              </div>
+              <div class="footer__contact-item">
+                <svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <div class="footer__contact-text">
+                  <strong>Telefone</strong>
+                  (51) 3000-0000<br>WhatsApp: (51) 99000-0000
+                </div>
+              </div>
+              <div class="footer__contact-item">
+                <svg class="footer__contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                  <polyline points="22,6 12,13 2,6"/>
+                </svg>
+                <div class="footer__contact-text">
+                  <strong>E-mail</strong>
+                  contato@lexassociados.com.br<br>Seg–Sex, 08h–18h
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Bottom Bar -->
+      <div class="footer__bottom">
+        <div class="footer__bottom-content">
+          <p class="footer__copyright">&copy; 2024 Lex & Associados. Todos os direitos reservados.</p>
+          <p class="footer__credit">Desenvolvido com ⚖️ no Rio Grande do Sul</p>
+          <p class="footer__oab">OAB/RS — Advocacia responsável</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+  
+  <!-- Accessibility Widget -->
+  <div class="accessibility">
+    <button class="accessibility__toggle" aria-label="Opções de acessibilidade">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10"/>
+        <path d="M12 16v-4"/>
+        <path d="M12 8h.01"/>
+      </svg>
+    </button>
+    <div class="accessibility__panel">
+      <h3 class="accessibility__title">Acessibilidade</h3>
+      <div class="accessibility__options">
+        <button class="accessibility__button" data-font-size="small">
+          <span class="accessibility__button-label">
+            <svg class="accessibility__button-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 7V4h16v3"/>
+              <path d="M9 20h6"/>
+              <path d="M12 4v16"/>
+            </svg>
+            Reduzir texto
+          </span>
+        </button>
+        <button class="accessibility__button accessibility__button--active" data-font-size="default">
+          <span class="accessibility__button-label">
+            <svg class="accessibility__button-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M12 16v-4"/>
+              <path d="M12 8h.01"/>
+            </svg>
+            Padrão
+          </span>
+        </button>
+        <button class="accessibility__button" data-font-size="large">
+          <span class="accessibility__button-label">
+            <svg class="accessibility__button-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 7V4h16v3"/>
+              <path d="M9 20h6"/>
+              <path d="M12 4v16"/>
+            </svg>
+            Aumentar texto
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Scroll to Top Button -->
+  <button class="scroll-to-top" aria-label="Voltar ao topo">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 15l-6-6-6 6"/>
+    </svg>
+  </button>
+  
+  <!-- JavaScript -->
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/counters.js"></script>
+  <script src="assets/js/blog-cards.js"></script>
+</body>
+</html>

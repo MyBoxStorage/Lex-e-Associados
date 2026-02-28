@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <style>
+      .bg { fill: #0D1B2A; }
+      .line { stroke: #C9A84C; stroke-width: 3; fill: none; }
+      .title { font-family: 'EB Garamond', Georgia, serif; font-size: 72px; font-weight: 700; fill: #F8F6F0; text-anchor: middle; }
+      .subtitle { font-family: 'Montserrat', sans-serif; font-size: 28px; font-weight: 500; fill: #C9A84C; text-anchor: middle; }
+      .tagline { font-family: 'EB Garamond', Georgia, serif; font-size: 24px; font-style: italic; fill: #BBBBBB; text-anchor: middle; }
+      .symbol { stroke: #C9A84C; stroke-width: 2; fill: none; }
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="630"/>
+  <line class="line" x1="0" y1="20" x2="1200" y2="20"/>
+  <line class="line" x1="0" y1="610" x2="1200" y2="610"/>
+  <!-- Scales of justice symbol (centered above title) -->
+  <g class="symbol" transform="translate(600, 180)">
+    <path d="M0 -50 L-40 10 L40 10 Z"/>
+    <line x1="0" y1="10" x2="0" y2="80"/>
+    <circle cx="0" cy="95" r="15"/>
+    <line x1="-35" y1="30" x2="-15" y2="30"/>
+    <ellipse cx="-25" cy="50" rx="20" ry="8"/>
+    <line x1="35" y1="30" x2="15" y2="30"/>
+    <ellipse cx="25" cy="50" rx="20" ry="8"/>
+  </g>
+  <text class="title" x="600" y="340">LEX &amp; ASSOCIADOS</text>
+  <text class="subtitle" x="600" y="400">Advocacia e Assessoria Jurídica</text>
+  <text class="tagline" x="600" y="450">Direito com clareza. Resultados com confiança.</text>
+</svg>

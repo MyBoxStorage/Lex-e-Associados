@@ -1,0 +1,248 @@
+/* ============================================
+   LEX & ASSOCIADOS - SERVICES PAGE STYLES
+   ============================================ */
+
+/* ============================================
+   SERVICES HERO
+   ============================================ */
+.services-hero {
+  position: relative;
+  min-height: 40vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: var(--navbar-height);
+  background: linear-gradient(135deg, var(--color-navy) 0%, var(--color-navy-mid) 100%);
+}
+
+.services-hero__content {
+  text-align: center;
+  padding: var(--space-xl) var(--space-md);
+}
+
+.services-hero__breadcrumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-md);
+}
+
+.services-hero__breadcrumb a {
+  color: var(--color-text-muted);
+  transition: color var(--transition-base);
+}
+
+.services-hero__breadcrumb a:hover {
+  color: var(--color-gold);
+}
+
+.services-hero__breadcrumb-separator {
+  color: var(--color-gold);
+}
+
+.services-hero__breadcrumb-current {
+  color: var(--color-gold);
+}
+
+.services-hero__title {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-4xl);
+  color: var(--color-text);
+  margin-bottom: var(--space-sm);
+}
+
+.services-hero__subtitle {
+  font-size: var(--font-size-md);
+  color: var(--color-text-muted);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: var(--line-height-relaxed);
+}
+
+/* ============================================
+   SERVICES LIST SECTION
+   ============================================ */
+.services-list {
+  padding: var(--space-xl) 0;
+}
+
+.service-detail {
+  padding: var(--space-xl) 0;
+}
+
+.service-detail:nth-child(even) {
+  background-color: var(--color-surface);
+}
+
+.service-detail__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-xl);
+  align-items: center;
+}
+
+.service-detail:nth-child(even) .service-detail__grid {
+  direction: rtl;
+}
+
+.service-detail:nth-child(even) .service-detail__content {
+  direction: ltr;
+}
+
+.service-detail:nth-child(even) .service-detail__visual {
+  direction: ltr;
+}
+
+.service-detail__icon {
+  width: 64px;
+  height: 64px;
+  color: var(--color-gold);
+  margin-bottom: var(--space-md);
+}
+
+.service-detail__title {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-3xl);
+  color: var(--color-text);
+  margin-bottom: var(--space-md);
+}
+
+.service-detail__description {
+  font-size: var(--font-size-base);
+  color: var(--color-text-muted);
+  line-height: var(--line-height-relaxed);
+  margin-bottom: var(--space-md);
+}
+
+.service-detail__subtitle {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-lg);
+  color: var(--color-text);
+  margin-bottom: var(--space-sm);
+}
+
+.service-detail__list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: var(--space-lg);
+}
+
+.service-detail__item {
+  display: flex;
+  align-items: center;
+  gap: var(--space-sm);
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+}
+
+.service-detail__item-icon {
+  width: 18px;
+  height: 18px;
+  color: var(--color-gold);
+  flex-shrink: 0;
+}
+
+.service-detail__cta {
+  display: inline-flex;
+}
+
+.service-detail__visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.service-detail__image {
+  width: 100%;
+  max-width: 500px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-card);
+}
+
+/* ============================================
+   CONSULTORIA PREVENTIVA BANNER
+   ============================================ */
+.consultoria-banner {
+  padding: var(--space-xl) var(--space-md);
+  background: linear-gradient(135deg, var(--color-gold) 0%, var(--color-gold-dark) 100%);
+  text-align: center;
+}
+
+.consultoria-banner__icon {
+  width: 48px;
+  height: 48px;
+  color: var(--color-navy);
+  margin: 0 auto var(--space-md);
+}
+
+.consultoria-banner__title {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-2xl);
+  color: var(--color-navy);
+  margin-bottom: var(--space-sm);
+}
+
+.consultoria-banner__text {
+  font-size: var(--font-size-base);
+  color: var(--color-navy);
+  opacity: 0.9;
+  max-width: 700px;
+  margin: 0 auto var(--space-lg);
+  line-height: var(--line-height-relaxed);
+}
+
+.consultoria-banner__cta {
+  display: inline-flex;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 991px) {
+  .service-detail__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+  }
+
+  .service-detail:nth-child(even) .service-detail__grid {
+    direction: ltr;
+  }
+
+  .service-detail__visual {
+    order: -1;
+  }
+
+  .service-detail__image {
+    max-width: 100%;
+    height: 300px;
+  }
+}
+
+@media (max-width: 767px) {
+  .services-hero__title {
+    font-size: var(--font-size-3xl);
+  }
+
+  .service-detail__title {
+    font-size: var(--font-size-2xl);
+  }
+
+  .service-detail__icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .service-detail__image {
+    height: 250px;
+  }
+
+  .consultoria-banner__title {
+    font-size: var(--font-size-xl);
+  }
+}

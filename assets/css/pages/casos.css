@@ -1,0 +1,332 @@
+/* ============================================
+   LEX & ASSOCIADOS - CASES PAGE STYLES
+   ============================================ */
+
+/* ============================================
+   CASES HERO
+   ============================================ */
+.cases-hero {
+  position: relative;
+  min-height: 40vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: var(--navbar-height);
+  background: linear-gradient(135deg, var(--color-navy) 0%, var(--color-navy-mid) 100%);
+}
+
+.cases-hero__content {
+  text-align: center;
+  padding: var(--space-xl) var(--space-md);
+}
+
+.cases-hero__breadcrumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-size: var(--font-size-sm);
+  color: var(--color-text-muted);
+  margin-bottom: var(--space-md);
+}
+
+.cases-hero__breadcrumb a {
+  color: var(--color-text-muted);
+  transition: color var(--transition-base);
+}
+
+.cases-hero__breadcrumb a:hover {
+  color: var(--color-gold);
+}
+
+.cases-hero__breadcrumb-separator {
+  color: var(--color-gold);
+}
+
+.cases-hero__breadcrumb-current {
+  color: var(--color-gold);
+}
+
+.cases-hero__title {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-4xl);
+  color: var(--color-text);
+  margin-bottom: var(--space-sm);
+}
+
+.cases-hero__subtitle {
+  font-size: var(--font-size-md);
+  color: var(--color-text-muted);
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: var(--line-height-relaxed);
+}
+
+/* ============================================
+   STATS BANNER
+   ============================================ */
+.cases-stats {
+  background-color: var(--color-surface);
+  padding: var(--space-lg) 0;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.cases-stats__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-md);
+  align-items: center;
+}
+
+.cases-stats__item {
+  text-align: center;
+  position: relative;
+}
+
+.cases-stats__item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 1px;
+  height: 60px;
+  background: linear-gradient(to bottom, transparent, var(--color-gold), transparent);
+}
+
+.cases-stats__number {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-4xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-gold);
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+
+.cases-stats__label {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  text-transform: uppercase;
+  letter-spacing: var(--letter-spacing-wider);
+  color: var(--color-text-muted);
+}
+
+/* ============================================
+   PROGRESS BARS SECTION
+   ============================================ */
+.progress-section {
+  padding: var(--space-xl) 0;
+}
+
+.progress-section__header {
+  text-align: center;
+  margin-bottom: var(--space-lg);
+}
+
+.progress-section__title {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-3xl);
+  color: var(--color-text);
+  margin-bottom: var(--space-sm);
+}
+
+.progress-section__line {
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--color-gold), var(--color-gold-light));
+  margin: 0 auto;
+}
+
+.progress-section__content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.progress-bar {
+  margin-bottom: var(--space-md);
+}
+
+.progress-bar__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.progress-bar__label {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text);
+}
+
+.progress-bar__value {
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-gold);
+}
+
+.progress-bar__track {
+  height: 8px;
+  background-color: var(--color-navy-light);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.progress-bar__fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--color-gold-dark), var(--color-gold));
+  border-radius: var(--radius-full);
+  width: 0;
+  transition: width 1.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ============================================
+   FEATURED CASES SECTION
+   ============================================ */
+.featured-cases {
+  padding: var(--space-xl) 0;
+  background-color: var(--color-surface);
+}
+
+.featured-cases__header {
+  text-align: center;
+  margin-bottom: var(--space-lg);
+}
+
+.featured-cases__title {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-3xl);
+  color: var(--color-text);
+  margin-bottom: var(--space-sm);
+}
+
+.featured-cases__line {
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--color-gold), var(--color-gold-light));
+  margin: 0 auto;
+}
+
+.featured-cases__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-md);
+}
+
+.case-card {
+  background-color: var(--color-navy);
+  border-left: 3px solid var(--color-gold);
+  border-radius: var(--radius-md);
+  padding: var(--space-lg);
+  transition: all var(--transition-base);
+}
+
+.case-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+.case-card__icon {
+  width: 40px;
+  height: 40px;
+  color: var(--color-gold);
+  margin-bottom: var(--space-sm);
+}
+
+.case-card__title {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-lg);
+  color: var(--color-text);
+  margin-bottom: var(--space-sm);
+}
+
+.case-card__result {
+  display: inline-block;
+  padding: 0.5rem 1rem;
+  background-color: var(--color-gold);
+  color: var(--color-navy);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-semibold);
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--space-sm);
+}
+
+.case-card__description {
+  color: var(--color-text-muted);
+  font-size: var(--font-size-sm);
+  line-height: var(--line-height-relaxed);
+}
+
+/* ============================================
+   TESTIMONIALS SECTION (Cases page)
+   ============================================ */
+.cases-testimonials {
+  padding: var(--space-xl) 0;
+}
+
+.cases-testimonials__header {
+  text-align: center;
+  margin-bottom: var(--space-lg);
+}
+
+.cases-testimonials__title {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-3xl);
+  color: var(--color-text);
+  margin-bottom: var(--space-sm);
+}
+
+.cases-testimonials__line {
+  width: 60px;
+  height: 3px;
+  background: linear-gradient(90deg, var(--color-gold), var(--color-gold-light));
+  margin: 0 auto;
+}
+
+.cases-testimonials__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-md);
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+@media (max-width: 991px) {
+  .cases-stats__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .cases-stats__item:not(:last-child)::after {
+    display: none;
+  }
+
+  .featured-cases__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cases-testimonials__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .cases-hero__title {
+    font-size: var(--font-size-3xl);
+  }
+
+  .cases-stats__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cases-stats__number {
+    font-size: var(--font-size-3xl);
+  }
+
+  .progress-section__title,
+  .featured-cases__title,
+  .cases-testimonials__title {
+    font-size: var(--font-size-2xl);
+  }
+}

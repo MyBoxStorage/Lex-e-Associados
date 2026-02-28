@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lexassociados.com.br/sitemap.xml
+
+# Disallow admin areas
+Disallow: /admin/
+Disallow: /wp-admin/
+Disallow: /cgi-bin/
+
+# Crawl-delay for heavy bots
+Crawl-delay: 10
